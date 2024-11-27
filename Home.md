@@ -1,0 +1,2 @@
+Welcome to the Altair--MULTIPLE-DISEASE-PREDICTION wiki!
+This project was developed as part of the Altair Data Science Hackathon, where it secured the first runner-up position. The hackathon challenged participants to solve complex data science problems using RapidMiner, a powerful platform for data analysis, machine learning, and predictive analytics.
